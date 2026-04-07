@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+openai
+openenv-core
+pydantic-settings
+PyYAML
+httpx

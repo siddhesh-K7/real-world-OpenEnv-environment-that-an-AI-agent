@@ -1,0 +1,19 @@
+name: customer_triage_env
+version: "1.0.0"
+description: "A real-world Customer Support Triage environment for AI agents. Categorize, prioritize, and respond to support tickets."
+environment_class: "environment:SupportTriageEnv"
+auth:
+  type: none
+tasks:
+  - id: triage_easy
+    name: "Basic Triage"
+    description: "Categorize a simple password reset ticket."
+    difficulty: "easy"
+  - id: triage_medium
+    name: "Technical Support"
+    description: "Identify a bug report and draft an acknowledgement."
+    difficulty: "medium"
+  - id: triage_hard
+    name: "Escalation & Resolution"
+    description: "Handle a billing dispute with escalation and refund confirmation."
+    difficulty: "hard"
